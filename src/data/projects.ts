@@ -1,7 +1,8 @@
 import project1 from '@/assets/project1.png';
 import project2 from '@/assets/project2.png';
 import project3 from '@/assets/project3.jpg';
-import kallurayaImg from '@/assets/kalluraya.png';
+import kallurayaImg from '@/assets/kalluraya-hotels.png';
+import lakryshaImg from '@/assets/lakryshawear.png';
 
 export interface ProjectData {
   id: string;
@@ -39,7 +40,7 @@ export const projects: ProjectData[] = [
     shortDescription: 'A full-featured e-commerce platform for Lakrysha Wear with product browsing, cart management, and secure checkout.',
     longDescription:
       `Lakrysha Wear is a modern e-commerce platform that lets users browse curated fashion collections, manage shopping carts, and securely checkout with integrated payment processing. It features a powerful admin dashboard for managing products, viewing sales analytics, and tracking customer activity. The backend is fully RESTful and supports user accounts, order history, and custom promotions.`,
-    image: project1,
+    image: lakryshaImg,
     tech: ['React', 'Node.js', 'Tailwind', 'TypeScript'],
     demo: 'https://lakryshawear.com/',
     features: [
