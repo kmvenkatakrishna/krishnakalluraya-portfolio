@@ -150,6 +150,18 @@ const Projects = () => {
                           </motion.span>
                         ))}
                       </div>
+                      {project.demo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-md bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors w-fit"
+                        >
+                          <ExternalLink size={14} />
+                          Visit Website
+                        </a>
+                      )}
                     </div>
                   </Card>
                 </Link>

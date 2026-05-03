@@ -60,7 +60,7 @@ const ProjectDetail = () => {
                   ))}
                 </div>
               </div>
-              {/* <div className="flex gap-4 mt-auto">
+              <div className="flex gap-4 mt-auto">
                 {project.github && (
                   <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex-1">
                     <Button variant="outline" className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground">
@@ -70,12 +70,12 @@ const ProjectDetail = () => {
                 )}
                 {project.demo && (
                   <a href={project.demo} target="_blank" rel="noopener noreferrer" className="flex-1">
-                    <Button className="w-full bg-secondary text-secondary-foreground hover:bg-secondary/90">
-                      <ExternalLink className="mr-2" size={18} /> Demo
+                    <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
+                      <ExternalLink className="mr-2" size={18} /> Visit Website
                     </Button>
                   </a>
                 )}
-              </div> */}
+              </div>
             </div>
           </div>
         </div>

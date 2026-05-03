@@ -14,7 +14,7 @@ const Home = () => {
       <WorkExperience />
       <Projects />
       <Skills />
-      {/* <Blog /> */}
+      <Blog />
       <Contact />
     </>
   );

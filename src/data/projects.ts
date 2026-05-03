@@ -35,14 +35,13 @@ export const projects: ProjectData[] = [
   },
   {
     id: 'ecommerce',
-    title: 'E-Commerce Platform',
-    shortDescription: 'A full-featured e-commerce application with cart management, payment integration, and admin dashboard.',
+    title: 'Lakrysha Wear – E-Commerce',
+    shortDescription: 'A full-featured e-commerce platform for Lakrysha Wear with product browsing, cart management, and secure checkout.',
     longDescription:
-      `This E-Commerce platform allows users to browse products, manage shopping carts, and securely checkout with payment integration. It features a powerful admin dashboard for managing products, viewing sales, and tracking customer activity. The backend is fully RESTful and supports user accounts, order history, and custom promotions.`,
+      `Lakrysha Wear is a modern e-commerce platform that lets users browse curated fashion collections, manage shopping carts, and securely checkout with integrated payment processing. It features a powerful admin dashboard for managing products, viewing sales analytics, and tracking customer activity. The backend is fully RESTful and supports user accounts, order history, and custom promotions.`,
     image: project1,
     tech: ['React', 'Node.js', 'Tailwind', 'TypeScript'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    demo: 'https://lakryshawear.com/',
     features: [
       'Product catalog with search and filter',
       'Cart and order management',
@@ -54,13 +53,12 @@ export const projects: ProjectData[] = [
   {
     id: 'gpracta',
     title: 'GPracta Website',
-    shortDescription: 'A website for a company that provides training and consulting services.',
+    shortDescription: 'A professional website for GPracta Technology Services, showcasing training and consulting services.',
     longDescription:
-      `Professional company site for GPracta, providing detailed pages for services, training programs, blog integration, and a dynamic contact form. The site is optimized for SEO and performance, accessible, and easy to update. Rich hero sections, testimonials, and resource carousels showcase the company's value.`,
+      `Professional company site for GPracta Technology Services, providing detailed pages for services, training programs, blog integration, and a dynamic contact form. The site is optimized for SEO and performance, accessible, and easy to update. Rich hero sections, testimonials, and resource carousels showcase the company's value.`,
     image: project2,
     tech: ['React', 'Express', 'Node.js', 'Tailwind'],
-    github: 'https://github.com',
-    demo: 'https://demo.com',
+    demo: 'https://gpracta.com',
     features: [
       'Dynamic content pages',
       'Contact/inquiry form',
