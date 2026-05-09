@@ -74,7 +74,7 @@ const Hero = () => {
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={20} />
               </Button>
             </Link>
-            <a href="/Venkatakrishna Kalluraya_Resume.pdf" download>
+            <a href="/resume.pdf" download>
               <Button size="lg" variant="outline" className="border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground">
                 <Download className="mr-2" size={20} />
                 Download Resume

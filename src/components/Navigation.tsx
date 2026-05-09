@@ -76,7 +76,7 @@ const Navigation = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <a href="/Venkatakrishna Kalluraya_Resume.pdf" download>
+              <a href="/resume.pdf" download>
                 <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
                   Resume
                 </Button>
@@ -163,7 +163,7 @@ const Navigation = () => {
                     className="pt-2"
                   >
                     <a 
-                      href="/Venkatakrishna Kalluraya_Resume.pdf" 
+                      href="/resume.pdf" 
                       download
                       className="block w-full"
                     >
