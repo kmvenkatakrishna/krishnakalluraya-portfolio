@@ -82,10 +82,10 @@ const About = () => {
             animate={isInView ? "visible" : "hidden"}
           >
             <motion.h2 className="text-4xl md:text-5xl font-bold mb-4" variants={itemVariants}>
-              <span className="text-gradient">About Me</span>
+              <span className="text-gradient">About Krishna Kalluraya</span>
             </motion.h2>
             <motion.p className="text-muted-foreground text-lg" variants={itemVariants}>
-              Get to know me better
+              Full-stack MERN developer focused on practical, scalable web applications
             </motion.p>
           </motion.div>
 
@@ -99,7 +99,7 @@ const About = () => {
               <div className="relative w-64 h-64 mx-auto md:w-80 md:h-80 rounded-2xl overflow-hidden border-4 border-primary/50">
                 <motion.img
                   src={profileImage}
-                  alt="Developer Profile"
+                  alt="Krishna Kalluraya, full-stack MERN developer"
                   className="w-full h-full object-cover"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
@@ -119,12 +119,12 @@ const About = () => {
               animate={isInView ? "visible" : "hidden"}
             >
               <motion.p className="text-lg text-muted-foreground leading-relaxed" variants={itemVariants}>
-                I'm a passionate <span className="text-primary font-semibold">Full-Stack Developer</span> with 
-                a deep love for creating elegant solutions to complex problems. With expertise in the 
-                complete JavaScript ecosystem, I build responsive, scalable web applications from concept to deployment.
+                Krishna Kalluraya is a <span className="text-primary font-semibold">Full-Stack MERN Developer</span> who builds
+                responsive web applications with React, Node.js, Express.js, MongoDB, TypeScript, and modern frontend tooling.
               </motion.p>
               <motion.p className="text-lg text-muted-foreground leading-relaxed" variants={itemVariants}>
-                I specialize in the MERN stack and enjoy every aspect of bringing ideas to life through code.
+                His work focuses on turning product ideas into reliable user interfaces, REST APIs, database-backed workflows,
+                authentication flows, and deployable web experiences.
               </motion.p>
               <motion.div className="flex flex-wrap gap-3 pt-4" variants={itemVariants}>
                 {['JavaScript', 'TypeScript', 'React', 'Node.js', 'MongoDB', 'Express'].map((tech, index) => (
