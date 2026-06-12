@@ -6,7 +6,7 @@ import heroImage from '@/assets/hero-bg.jpg';
 
 const Hero = () => {
   const [displayText, setDisplayText] = useState('');
-  const roles = ['Full-Stack Developer', 'MERN Specialist', 'Problem Solver', 'Code Enthusiast'];
+  const roles = ['Full-Stack Developer', 'MERN Specialist', 'React Developer', 'Node.js Developer'];
   const [roleIndex, setRoleIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
@@ -63,8 +63,8 @@ const Hero = () => {
           </div>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Crafting exceptional web experiences.
-            Turning ideas into scalable, performant applications.
+            Krishna Kalluraya is a full-stack MERN developer building responsive React,
+            Node.js, Express, and MongoDB applications from concept to deployment.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
