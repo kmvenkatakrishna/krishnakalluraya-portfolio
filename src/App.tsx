@@ -13,6 +13,7 @@ import BlogList from "./pages/BlogList";
 import NotFound from "./pages/NotFound";
 import ProjectDetail from './pages/ProjectDetail';
 import MainLayout from "./components/MainLayout";
+import SeoManager from "./components/SeoManager";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <SeoManager />
         <Routes>
           {/* Routes with MainLayout (includes Nav and Footer) */}
           <Route element={<MainLayout />}>
