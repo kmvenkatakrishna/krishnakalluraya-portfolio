@@ -3,23 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hobbies &amp; Photography — Krishna Kalluraya</title>
+<title>Hobbies — Krishna Kalluraya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#F7F7F6;--surface:#FFFFFF;--ink:#161616;--muted:#666666;--line:#E3E3E1;--a:#1F7A5A;--on-a:#FFFFFF;--soft:#EDEDEB;
-  --paper:#FFFFFF;--paper-ink:#1F1F1F;--paper-muted:#6B6B6B;
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --hand:"Caveat",cursive;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;--paper:#F5F3EE;--paper-ink:#181818;--paper-muted:#5A5A5A;color-scheme:dark}
+  :root:not([data-theme="light"]){--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;color-scheme:dark}
 }
-:root[data-theme="dark"]{--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;--paper:#F5F3EE;--paper-ink:#181818;--paper-muted:#5A5A5A;color-scheme:dark}
+:root[data-theme="dark"]{--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -56,123 +54,31 @@ nav a.link:hover,nav a.link.active{color:var(--ink);background:var(--soft)}
 .page-hero h1 em{font-style:italic;color:var(--a)}
 .lead{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:38em;margin:0}
 
-/* sections */
-.sec{padding:68px 0;border-top:1px solid var(--line)}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:42px}
-.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,56px);line-height:1.02;letter-spacing:-.025em;margin:0}
-.sec-head p{color:var(--muted);margin:0;max-width:26em}
-
-/* polaroid gallery */
-.polaroid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:34px 28px;padding:12px 4px 24px}
-.polaroid{
-  background:var(--paper);
-  color:var(--paper-ink);
-  padding:14px 14px 20px;
-  border-radius:4px;
-  box-shadow:0 14px 34px -14px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.08);
-  border:1px solid rgba(0,0,0,.06);
-  transform:rotate(var(--rot,0deg));
-  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease;
-  cursor:pointer;
-  position:relative;
+/* hobbies grid */
+.sec{padding:64px 0 96px;border-top:1px solid var(--line)}
+.hobby-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.hobby-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:30px;
   display:flex;
   flex-direction:column;
+  justify-content:space-between;
+  gap:18px;
+  transition:transform .25s,border-color .25s,box-shadow .25s;
 }
-.polaroid:hover{
-  transform:rotate(0deg) translateY(-10px) scale(1.03);
-  box-shadow:0 28px 56px -18px rgba(0,0,0,.45),0 6px 14px rgba(0,0,0,.12);
-  z-index:5;
-}
-.polaroid .frame{
-  width:100%;
-  aspect-ratio:1/1;
-  background:#E7E5DF;
-  overflow:hidden;
-  position:relative;
-}
-.polaroid img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-  transition:transform .5s ease;
-}
-.polaroid:hover img{transform:scale(1.04)}
-.polaroid .cap{
-  margin-top:14px;
-  min-height:42px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-.polaroid .title{
-  font-family:var(--hand);
-  font-size:25px;
-  line-height:1.1;
-  font-weight:600;
-  color:var(--paper-ink);
-}
-.polaroid .meta{
-  font-family:var(--sans);
-  font-size:12px;
-  color:var(--paper-muted);
-  margin-top:4px;
-  letter-spacing:.02em;
-}
-
-/* empty placeholder state inside polaroid when image not added yet */
-.polaroid .placeholder{
-  width:100%;
-  height:100%;
-  display:grid;
-  place-items:center;
-  text-align:center;
-  padding:18px;
-  background:linear-gradient(135deg,#EAE7DF 0%,#D8D3C8 100%);
-  color:#5D5A52;
-  font-size:13.5px;
-}
-.polaroid .placeholder svg{opacity:.55;margin-bottom:6px}
-
-/* lightbox */
-.lightbox{
-  position:fixed;inset:0;z-index:100;
-  background:rgba(12,12,12,.82);
-  backdrop-filter:blur(8px);
-  display:none;
-  place-items:center;
-  padding:24px;
-}
-.lightbox.open{display:grid;animation:fadeIn .2s ease}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-.lb-card{
-  background:var(--paper);
-  color:var(--paper-ink);
-  padding:16px 16px 26px;
-  border-radius:6px;
-  max-width:min(540px,92vw);
-  width:100%;
-  box-shadow:0 32px 80px rgba(0,0,0,.6);
-  position:relative;
-}
-.lb-card img{width:100%;max-height:68vh;object-fit:contain;background:#1A1A1A;display:block}
-.lb-cap{margin-top:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.lb-cap strong{font-family:var(--hand);font-size:30px;line-height:1.1}
-.lb-cap span{font-size:13px;color:var(--paper-muted)}
-.lb-close{
-  position:absolute;top:-14px;right:-14px;
-  width:36px;height:36px;border-radius:50%;
-  border:0;background:var(--ink);color:var(--bg);
-  font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;
-  box-shadow:0 6px 16px rgba(0,0,0,.3);
-}
-
-/* other hobbies */
-.hobby-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.hobby-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s}
 .hobby-card:hover{transform:translateY(-4px);border-color:var(--a)}
-.hobby-card h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 10px}
-.hobby-card p{color:var(--muted);margin:0;font-size:15.5px}
+.hobby-card.clickable{cursor:pointer;position:relative}
+.hobby-card.clickable:hover{box-shadow:0 20px 44px -24px rgba(0,0,0,.35)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.hobby-icon{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--a);display:grid;place-items:center;flex-shrink:0}
+.pill{font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;background:var(--soft);color:var(--a);border:1px solid var(--line)}
+.hobby-card h2{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin:0 0 10px}
+.hobby-card p{color:var(--muted);margin:0;font-size:16px}
+.card-cta{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--a);margin-top:6px}
+.card-cta .arrow{transition:transform .25s}
+.hobby-card.clickable:hover .card-cta .arrow{transform:translateX(5px)}
 
 /* reveal */
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
@@ -184,15 +90,14 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
 .top-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:inline-grid;place-items:center;transition:transform .25s,border-color .25s,color .25s}
 .top-btn:hover{border-color:var(--a);color:var(--a);transform:translateY(-3px)}
 
-@media (max-width:860px){
+@media (max-width:760px){
   .hobby-grid{grid-template-columns:1fr}
 }
 @media (max-width:520px){
   .container{padding:0 18px}
   .logo{font-size:18px}
-  nav a.link{padding:6px 9px;font-size:13.5px}
-  .icon-btn{width:34px;height:34px;margin-left:2px}
-  .polaroid-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px 18px}
+  .icon-btn,.menu-btn{width:34px;height:34px}
+  .hobby-card{padding:24px}
 }
 @media (min-width:1500px){.container{max-width:1240px}}
 </style>
@@ -223,51 +128,65 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
   <div class="container">
     <div class="page-hero">
       <span class="eyebrow">● Life offline</span>
-      <h1>Hobbies &amp; <em>frames.</em></h1>
-      <p class="lead">Outside of building software, I love slowing down with photography, exploring visual design, and capturing everyday moments.</p>
+      <h1>Hobbies &amp; <em>interests.</em></h1>
+      <p class="lead">Outside of building software, these are the things that keep me curious, grounded, and inspired.</p>
     </div>
 
-    <section id="photography" class="sec reveal">
-      <div class="sec-head">
-        <h2>Photography</h2>
-        <p>Moments I’ve captured, pinned here in classic Polaroid prints. Click any frame to inspect it up close.</p>
-      </div>
-      <div class="polaroid-grid" id="polaroid-grid"></div>
-    </section>
-
     <section class="sec reveal">
-      <div class="sec-head">
-        <h2>Other interests</h2>
-        <p>Things that keep me curious when I’m away from work.</p>
-      </div>
       <div class="hobby-grid">
-        <div class="hobby-card">
-          <h3>UI &amp; Craft</h3>
-          <p>Studying typography, micro-interactions, and editorial web layouts that feel tactile and calm.</p>
-        </div>
-        <div class="hobby-card">
-          <h3>Tech &amp; Tinkering</h3>
-          <p>Experimenting with new web APIs, automating small daily workflows, and polishing side projects.</p>
-        </div>
-        <div class="hobby-card">
-          <h3>Travel &amp; Roads</h3>
-          <p>Weekend drives, coastal sunsets, and finding quiet corners with a good cup of coffee.</p>
-        </div>
+        <a class="hobby-card clickable" href="photography.html">
+          <div>
+            <div class="card-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3.5"/></svg>
+              </div>
+              <span class="pill">Polaroid Gallery</span>
+            </div>
+            <h2 style="margin-top:18px">Photography</h2>
+            <p>Capturing golden hours, quiet streets, and coastal drives. Tap to browse all my shots in Polaroid format.</p>
+          </div>
+          <span class="card-cta">Open Polaroid grid <span class="arrow">→</span></span>
+        </a>
+
+        <article class="hobby-card">
+          <div>
+            <div class="card-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </div>
+            </div>
+            <h2 style="margin-top:18px">UI &amp; Craft</h2>
+            <p>Studying typography, micro-interactions, and editorial web layouts that feel tactile and calm.</p>
+          </div>
+        </article>
+
+        <article class="hobby-card">
+          <div>
+            <div class="card-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+            </div>
+            <h2 style="margin-top:18px">Tech &amp; Tinkering</h2>
+            <p>Experimenting with new web APIs, automating small daily workflows, and polishing side projects.</p>
+          </div>
+        </article>
+
+        <article class="hobby-card">
+          <div>
+            <div class="card-top">
+              <div class="hobby-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              </div>
+            </div>
+            <h2 style="margin-top:18px">Travel &amp; Roads</h2>
+            <p>Weekend drives, coastal sunsets, and finding quiet corners with a good cup of coffee.</p>
+          </div>
+        </article>
       </div>
     </section>
   </div>
 </main>
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
-  <div class="lb-card">
-    <button class="lb-close" id="lb-close" type="button" aria-label="Close preview">×</button>
-    <img id="lb-img" src="" alt="">
-    <div class="lb-cap">
-      <strong id="lb-title"></strong>
-      <span id="lb-meta"></span>
-    </div>
-  </div>
-</div>
 
 <footer>
   <div class="container">
@@ -307,66 +226,6 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
     if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
   })},{threshold:.1});
   document.querySelectorAll('.reveal').forEach(function(n){io.observe(n)});
-
-  // Add your photos inside images/photos/ and list them here:
-  var PHOTOS=[
-    {src:'images/photos/photo-1.jpg',caption:'Golden hour',meta:'Drop photo-1.jpg in images/photos/',rot:'-2.4deg'},
-    {src:'images/photos/photo-2.jpg',caption:'Quiet streets',meta:'Drop photo-2.jpg in images/photos/',rot:'1.8deg'},
-    {src:'images/photos/photo-3.jpg',caption:'Coastal breeze',meta:'Drop photo-3.jpg in images/photos/',rot:'-1.2deg'},
-    {src:'images/photos/photo-4.jpg',caption:'Morning light',meta:'Drop photo-4.jpg in images/photos/',rot:'2.3deg'},
-    {src:'images/photos/photo-5.jpg',caption:'City dusk',meta:'Drop photo-5.jpg in images/photos/',rot:'-1.9deg'},
-    {src:'images/photos/photo-6.jpg',caption:'Weekend drive',meta:'Drop photo-6.jpg in images/photos/',rot:'1.4deg'}
-  ];
-
-  var grid=document.getElementById('polaroid-grid');
-  var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lb-img'),lbTitle=document.getElementById('lb-title'),lbMeta=document.getElementById('lb-meta');
-
-  function openLightbox(item){
-    lbImg.src=item.src;
-    lbImg.alt=item.caption;
-    lbTitle.textContent=item.caption;
-    lbMeta.textContent=item.meta||'';
-    lb.classList.add('open');
-  }
-  function closeLightbox(){lb.classList.remove('open');lbImg.src=''}
-  document.getElementById('lb-close').addEventListener('click',closeLightbox);
-  lb.addEventListener('click',function(e){if(e.target===lb)closeLightbox()});
-  addEventListener('keydown',function(e){if(e.key==='Escape')closeLightbox()});
-
-  PHOTOS.forEach(function(item){
-    var card=document.createElement('article');
-    card.className='polaroid';
-    card.style.setProperty('--rot',item.rot||'0deg');
-    card.tabIndex=0;
-
-    var frame=document.createElement('div');
-    frame.className='frame';
-
-    var img=document.createElement('img');
-    img.src=item.src;
-    img.alt=item.caption;
-    img.loading='lazy';
-    img.onerror=function(){
-      frame.innerHTML='<div class="placeholder"><div><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M7 5l1.5-2h7L17 5"/></svg><div>Photo slot ready</div></div></div>';
-      card.style.cursor='default';
-      card.dataset.empty='1';
-    };
-    frame.appendChild(img);
-
-    var cap=document.createElement('div');
-    cap.className='cap';
-    cap.innerHTML='<div class="title"></div><div class="meta"></div>';
-    cap.querySelector('.title').textContent=item.caption;
-    cap.querySelector('.meta').textContent=item.meta||'';
-
-    card.appendChild(frame);
-    card.appendChild(cap);
-
-    function handleOpen(){if(!card.dataset.empty)openLightbox(item)}
-    card.addEventListener('click',handleOpen);
-    card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')handleOpen()});
-    grid.appendChild(card);
-  });
 })();
 </script>
 </body>
