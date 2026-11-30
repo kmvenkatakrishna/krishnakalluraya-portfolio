@@ -14,7 +14,7 @@
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --hand:"Caveat",cursive;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+  box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;--paper:#F5F3EE;--paper-ink:#181818;--paper-muted:#5A5A5A;color-scheme:dark}
@@ -50,7 +50,7 @@ nav a.link:hover,nav a.link.active{color:var(--ink);background:var(--soft)}
 }
 
 /* hero */
-.page-hero{padding:64px 0 40px}
+.page-hero{padding:28px 0 32px}
 .back-link{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;color:var(--muted);margin-bottom:22px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);transition:.2s}
 .back-link:hover{border-color:var(--a);color:var(--a);transform:translateX(-2px)}
 .page-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,8vw,92px);line-height:.98;letter-spacing:-.03em;margin:0 0 18px}
