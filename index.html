@@ -89,36 +89,6 @@
     rel="stylesheet">
   <style>
     :root {
-      --bg: #F7F7F6;
-      --surface: #FFFFFF;
-      --ink: #161616;
-      --muted: #666666;
-      --line: #E3E3E1;
-      --a: #1F7A5A;
-      --on-a: #FFFFFF;
-      --soft: #EDEDEB;
-      --serif: "Newsreader", Georgia, "Times New Roman", serif;
-      --sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-      box-sizing: border-box;
-      padding-bottom: env(safe-area-inset-bottom, 0px);
-      color-scheme: light;
-    }
-
-    @media (prefers-color-scheme:dark) {
-      :root:not([data-theme="light"]) {
-        --bg: #0F0F0F;
-        --surface: #181818;
-        --ink: #EDEDED;
-        --muted: #9A9A9A;
-        --line: #272727;
-        --a: #5FD3A1;
-        --on-a: #0F0F0F;
-        --soft: #202020;
-        color-scheme: dark
-      }
-    }
-
-    :root[data-theme="dark"] {
       --bg: #0F0F0F;
       --surface: #181818;
       --ink: #EDEDED;
@@ -127,7 +97,23 @@
       --a: #5FD3A1;
       --on-a: #0F0F0F;
       --soft: #202020;
-      color-scheme: dark
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      box-sizing: border-box;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      color-scheme: dark;
+    }
+
+    :root[data-theme="light"] {
+      --bg: #F7F7F6;
+      --surface: #FFFFFF;
+      --ink: #161616;
+      --muted: #666666;
+      --line: #E3E3E1;
+      --a: #1F7A5A;
+      --on-a: #FFFFFF;
+      --soft: #EDEDEB;
+      color-scheme: light
     }
 
     html {
@@ -1527,7 +1513,7 @@
       try { var t = localStorage.getItem('theme'); if (t) root.setAttribute('data-theme', t) } catch (e) { }
       document.getElementById('theme').addEventListener('click', function () {
         var cur = root.getAttribute('data-theme');
-        var dark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        var dark = cur ? cur === 'dark' : true;
         var next = dark ? 'light' : 'dark'; root.setAttribute('data-theme', next);
         try { localStorage.setItem('theme', next) } catch (e) { }
       });

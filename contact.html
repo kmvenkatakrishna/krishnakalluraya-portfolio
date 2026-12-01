@@ -32,15 +32,12 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F7F7F6;--surface:#FFFFFF;--ink:#161616;--muted:#666666;--line:#E3E3E1;--a:#1F7A5A;--on-a:#FFFFFF;--soft:#EDEDEB;
+  --bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+  box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;color-scheme:dark}
+:root[data-theme="light"]{--bg:#F7F7F6;--surface:#FFFFFF;--ink:#161616;--muted:#666666;--line:#E3E3E1;--a:#1F7A5A;--on-a:#FFFFFF;--soft:#EDEDEB;color-scheme:light}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -201,7 +198,7 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
   try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
   document.getElementById('theme').addEventListener('click',function(){
     var cur=root.getAttribute('data-theme');
-    var dark=cur?cur==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+    var dark=cur?cur==='dark':true;
     var next=dark?'light':'dark';root.setAttribute('data-theme',next);
     try{localStorage.setItem('theme',next)}catch(e){}
   });
