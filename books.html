@@ -163,7 +163,6 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
       </div>
       <h1>Books I <em>read.</em></h1>
       <p class="lead">A curated shelf of books that shaped how I write software, think about craft, and stay curious outside of code.</p>
-      <div class="disclosure">Affiliate links are placeholders for now and will be updated soon.</div>
     </div>
 
     <section class="sec">
@@ -275,9 +274,10 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
     top.querySelector('.book-author').textContent=b.author;
     top.querySelector('.book-note').textContent=b.note;
 
-    var foot=document.createElement('div');
-    foot.className='book-foot';
+    card.appendChild(top);
     if(b.url){
+      var foot=document.createElement('div');
+      foot.className='book-foot';
       var a=document.createElement('a');
       a.className='aff-link';
       a.href=b.url;
@@ -285,15 +285,8 @@ footer .container{display:flex;justify-content:space-between;align-items:center;
       a.rel='noopener noreferrer sponsored';
       a.textContent='Get the book ↗';
       foot.appendChild(a);
-    }else{
-      var span=document.createElement('span');
-      span.className='aff-placeholder';
-      span.textContent='Affiliate link coming soon';
-      foot.appendChild(span);
+      card.appendChild(foot);
     }
-
-    card.appendChild(top);
-    card.appendChild(foot);
     grid.appendChild(card);
   });
 })();
