@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Books | Krishna Kalluraya</title>
+<meta name="description" content="Books Krishna Kalluraya has read and recommends across software engineering, design, and personal growth.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://krishnakalluraya.in/books.html">
+<link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Books | Krishna Kalluraya">
+<meta property="og:description" content="Books I've read and recommend across software engineering, design, and mindset.">
+<meta property="og:url" content="https://krishnakalluraya.in/books.html">
+<meta property="og:image" content="https://krishnakalluraya.in/images/profile.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0F0F0F;--surface:#181818;--ink:#EDEDED;--muted:#9A9A9A;--line:#272727;--a:#5FD3A1;--on-a:#0F0F0F;--soft:#202020;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
+}
+:root[data-theme="light"]{--bg:#F7F7F6;--surface:#FFFFFF;--ink:#161616;--muted:#666666;--line:#E3E3E1;--a:#1F7A5A;--on-a:#FFFFFF;--soft:#EDEDEB;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:6px}
+.container{max-width:1120px;margin:0 auto;padding:0 24px;width:100%}
+
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:var(--serif);font-size:22px;font-weight:600;white-space:nowrap}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav a.link{padding:8px 13px;border-radius:999px;color:var(--muted);font-size:15px;font-weight:500;transition:.2s}
+nav a.link:hover,nav a.link.active{color:var(--ink);background:var(--soft)}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:16px;display:grid;place-items:center;transition:.25s;margin-left:6px;flex-shrink:0}
+.icon-btn:hover{border-color:var(--a);transform:rotate(180deg)}
+.menu-btn{display:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;place-items:center;transition:.2s;margin-left:4px;padding:0;flex-shrink:0}
+.menu-btn:hover{border-color:var(--a);color:var(--a)}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg);padding:12px 24px 18px}
+.mobile-menu.open{display:grid;gap:4px}
+.mobile-menu a{padding:10px 14px;border-radius:12px;font-size:16px;font-weight:500;color:var(--muted);transition:.2s}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--ink);background:var(--soft)}
+@media (max-width:680px){nav a.link{display:none}.menu-btn{display:grid}}
+
+/* page hero */
+main{flex:1}
+.page-hero{padding:24px 0 36px;border-bottom:1px solid var(--line)}
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;color:var(--muted);margin-bottom:22px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);transition:.2s}
+.back-link:hover{border-color:var(--a);color:var(--a);transform:translateX(-2px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--a);margin-bottom:14px;margin-left:10px}
+.page-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(42px,6.5vw,76px);line-height:.98;letter-spacing:-.025em;margin:0}
+.page-hero h1 em{font-style:italic;color:var(--a)}
+.lead{margin:18px 0 0;max-width:640px;font-size:18px;color:var(--muted)}
+.disclosure{margin:14px 0 0;font-size:13.5px;color:var(--muted);display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+
+/* books grid */
+.sec{padding:52px 0 88px}
+.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.book-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:28px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:20px;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.book-card:hover{
+  transform:translateY(-3px);
+  border-color:color-mix(in srgb,var(--a) 45%,var(--line));
+  box-shadow:0 18px 40px -24px rgba(0,0,0,.35);
+}
+.book-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.book-icon{width:44px;height:44px;border-radius:12px;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;color:var(--a);flex-shrink:0}
+.pill{font-size:12.5px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--a);border:1px solid var(--line)}
+.book-card h2{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.15;margin:16px 0 4px}
+.book-author{font-size:14.5px;color:var(--a);font-weight:500;margin-bottom:10px}
+.book-note{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+.book-foot{padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.aff-link{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 16px;border-radius:999px;
+  background:var(--a);color:var(--on-a);
+  font-size:14px;font-weight:600;
+  transition:transform .2s,opacity .2s;
+}
+.aff-link:hover{transform:translateY(-1px);opacity:.92}
+.aff-placeholder{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border-radius:999px;
+  background:var(--soft);color:var(--muted);
+  border:1px dashed var(--line);
+  font-size:13.5px;font-weight:500;
+}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+footer .container{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top-fab{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:45;width:46px;height:46px;border-radius:50%;border:0;padding:0;background:var(--surface);color:var(--ink);box-shadow:0 10px 28px -8px rgba(0,0,0,.35);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px) scale(.92);transition:opacity .25s,transform .25s,color .25s}
+.top-fab.show{opacity:1;pointer-events:auto;transform:none}
+.top-fab:hover{color:var(--a);transform:translateY(-3px)}
+.top-fab svg.ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.top-fab circle.track-bg{fill:none;stroke:var(--line);stroke-width:2.5}
+.top-fab circle.prog{fill:none;stroke:var(--a);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:125.66;stroke-dashoffset:125.66}
+
+@media (max-width:520px){
+  .container{padding:0 18px}
+  .logo{font-size:18px}
+  .icon-btn,.menu-btn{width:34px;height:34px}
+  .book-card{padding:22px}
+  .books-grid{grid-template-columns:1fr}
+}
+@media (min-width:1500px){.container{max-width:1240px}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="container bar">
+    <a class="logo" href="index.html" aria-label="Krishna Kalluraya, home">Krishna<span class="last"> Kalluraya</span></a>
+    <nav aria-label="Main">
+      <a class="link" href="about.html">About</a>
+      <a class="link" href="projects.html">Projects</a>
+      <a class="link active" href="hobbies.html">Hobbies</a>
+      <a class="link" href="contact.html">Contact</a>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch colour theme">◐</button>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a class="active" href="hobbies.html">Hobbies</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="container">
+    <div class="page-hero">
+      <div>
+        <a class="back-link" href="hobbies.html">← Back to Hobbies</a>
+        <span class="eyebrow">● Reading list</span>
+      </div>
+      <h1>Books I <em>read.</em></h1>
+      <p class="lead">A curated shelf of books that shaped how I write software, think about craft, and stay curious outside of code.</p>
+      <div class="disclosure">Affiliate links are placeholders for now and will be updated soon.</div>
+    </div>
+
+    <section class="sec">
+      <div class="books-grid" id="books-grid"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Krishna Kalluraya. All rights reserved.</span>
+  </div>
+</footer>
+<button class="top-fab" id="top-fab" type="button" aria-label="Back to top" title="Back to top"><svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle class="track-bg" cx="23" cy="23" r="20"/><circle class="prog" id="top-prog" cx="23" cy="23" r="20"/></svg><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<script>
+(function(){
+  var root=document.documentElement;root.classList.add('js');
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+  document.getElementById('theme').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    var dark=cur?cur==='dark':true;
+    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+  var hdr=document.getElementById('hdr'),fab=document.getElementById('top-fab'),prog=document.getElementById('top-prog'),circ=125.66;
+  function onScroll(){
+    hdr.classList.toggle('scrolled',scrollY>8);
+    if(fab&&prog){
+      var max=document.documentElement.scrollHeight-innerHeight;
+      var pct=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
+      prog.style.strokeDashoffset=(circ*(1-pct)).toFixed(2);
+      fab.classList.toggle('show',scrollY>160);
+    }
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(fab){fab.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})})}
+  var mb=document.getElementById('menu-btn'),mm=document.getElementById('mobile-menu');
+  if(mb&&mm){
+    mb.addEventListener('click',function(){
+      var open=mm.classList.toggle('open');
+      mb.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mm.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){mm.classList.remove('open');mb.setAttribute('aria-expanded','false')});
+    });
+    document.addEventListener('click',function(e){
+      if(!hdr.contains(e.target)){mm.classList.remove('open');mb.setAttribute('aria-expanded','false')}
+    });
+  }
+
+  // Update with your books and paste your affiliate URL into `url` when ready:
+  var BOOKS=[
+    {
+      title:'The Pragmatic Programmer',
+      author:'David Thomas & Andrew Hunt',
+      category:'Engineering',
+      note:'Timeless habits on ownership, clean abstractions, and thinking clearly about every line of code.',
+      url:''
+    },
+    {
+      title:'Clean Code',
+      author:'Robert C. Martin',
+      category:'Craft',
+      note:'Practical principles for writing readable, maintainable functions and keeping complexity under control.',
+      url:''
+    },
+    {
+      title:'Designing Data-Intensive Applications',
+      author:'Martin Kleppmann',
+      category:'Systems',
+      note:'Deep dive into how databases, replication, and distributed systems actually work under the hood.',
+      url:''
+    },
+    {
+      title:'Don\'t Make Me Think',
+      author:'Steve Krug',
+      category:'Design & UX',
+      note:'Short, sharp guide to building intuitive web interfaces that respect the user\'s attention.',
+      url:''
+    },
+    {
+      title:'Atomic Habits',
+      author:'James Clear',
+      category:'Mindset',
+      note:'Small, repeatable systems for staying consistent in both engineering work and everyday life.',
+      url:''
+    },
+    {
+      title:'Deep Work',
+      author:'Cal Newport',
+      category:'Focus',
+      note:'Why uninterrupted focus is a superpower when shipping complex software and learning new stacks.',
+      url:''
+    }
+  ];
+
+  var grid=document.getElementById('books-grid');
+  var bookSvg='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>';
+
+  BOOKS.forEach(function(b){
+    var card=document.createElement('article');
+    card.className='book-card';
+
+    var top=document.createElement('div');
+    top.innerHTML='<div class="book-top"><div class="book-icon">'+bookSvg+'</div><span class="pill"></span></div><h2></h2><div class="book-author"></div><p class="book-note"></p>';
+    top.querySelector('.pill').textContent=b.category;
+    top.querySelector('h2').textContent=b.title;
+    top.querySelector('.book-author').textContent=b.author;
+    top.querySelector('.book-note').textContent=b.note;
+
+    var foot=document.createElement('div');
+    foot.className='book-foot';
+    if(b.url){
+      var a=document.createElement('a');
+      a.className='aff-link';
+      a.href=b.url;
+      a.target='_blank';
+      a.rel='noopener noreferrer sponsored';
+      a.textContent='Get the book ↗';
+      foot.appendChild(a);
+    }else{
+      var span=document.createElement('span');
+      span.className='aff-placeholder';
+      span.textContent='Affiliate link coming soon';
+      foot.appendChild(span);
+    }
+
+    card.appendChild(top);
+    card.appendChild(foot);
+    grid.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>
